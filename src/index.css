@@ -14,6 +14,7 @@
   --font-mono: "Geist Mono Variable", ui-monospace, monospace;
   --font-heading: var(--font-sans);
   --font-display: "Archivo Variable", var(--font-sans);
+  --color-field: var(--color-db-field);
   --color-db-field: #087f56;
   --color-db: var(--db);
   --color-added: var(--added);
@@ -145,6 +146,8 @@
     font-stretch: 112%;
   }
 }
+
+@keyframes front-filling { from { transform: scaleX(0); } }
 
 /* Notes, which are Markdown. */
 .document { font-size: 0.95rem; line-height: 1.7; overflow-wrap: anywhere; }
